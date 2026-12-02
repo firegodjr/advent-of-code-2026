@@ -9,7 +9,7 @@ function topn(dict, uniqueTokens, n, descending) {
     return result;
 }
 
-readFile('./day1.txt')
+readFile('../input/day1.txt')
     .then(res => res.toString())
     .then(text => {
         var tokens = text.split('\n')
